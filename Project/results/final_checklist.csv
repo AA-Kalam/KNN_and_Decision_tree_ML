@@ -1,0 +1,28 @@
+بند/بازه,شرح,انجام شده
+۶,بارگذاری، شکل، dtypes و توزیع y,True
+۷,NaN، duplicate، unknown، IQR و pdays=-1,True
+۸,تفکیک ویژگی‌های عددی و دسته‌ای,True
+۹,حذف duration و توضیح,True
+۱۰,تقسیم ۷۰/۱۵/۱۵ Stratified,True
+۱۱,StandardScaler و OneHotEncoder برای KNN و مدل‌ها,True
+۱۲,Fit preprocessing فقط روی train,True
+۱۳,توضیح Data Leakage استانداردسازی پیش از split,True
+۱۴,Grid Search کامل درخت ۹۰ ترکیب روی اعتبارسنجی,True
+۱۵,انتخاب درخت فقط بر اساس اعتبارسنجی,True
+۱۶,رسم درخت محدود عمق,True
+۱۷,Top 10 Feature Importance,True
+۱۸,تحلیل عمق و بیش‌برازش,True
+۱۹,دو پیش‌بینی صحیح و دو اشتباه آزمون,True
+۲۰,پاسخ آموزش/اعتبارسنجی/آزمون درخت,True
+۲۱–۲۷,CustomKNN و منطق فاصله، همسایه و رأی وزن دار,True
+۲۸–۳۰,همهٔ ۱۱ K × ۳ metric × ۲ وزن CustomKNN و مقایسه sklearn,True
+۳۱,پاسخ Curse of Dimensionality,True
+32–36,معیارها، زمان‌ها، memory، imbalance و انتخاب نهایی,True
+37,SEED اختصاصی,True
+38,سه K افزوده و دلیل انتخاب,True
+39,Ablation حذف pdays/previous/poutcome,True
+40,Walkthrough CustomKNN,True
+41,پیش‌بینی پنج نمونهٔ آزمون,True
+42,اعداد مبتنی بر خروجی واقعی,True
+43,تنظیم مدل فقط با train/validation,True
+44,Subsample طبقه‌بندی‌شدهٔ 5000 و مقایسهٔ fair,True

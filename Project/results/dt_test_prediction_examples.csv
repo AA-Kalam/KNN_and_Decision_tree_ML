@@ -1,0 +1,5 @@
+type,test_index,age,job,education,balance,campaign,pdays,previous,true_label,predicted_label,predicted_probability_yes
+TP,31355,37,admin.,tertiary,1000,1,-1,0,1,1,0.9
+TN,36532,50,blue-collar,primary,65,1,-1,0,0,0,0.0
+FP,40811,31,management,tertiary,199,2,461,4,0,1,0.875
+FN,16842,28,unemployed,tertiary,497,6,-1,0,1,0,0.0

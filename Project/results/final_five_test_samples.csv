@@ -1,0 +1,6 @@
+age,job,education,balance,contact,pdays,previous,y_true,Decision_Tree,CustomKNN
+31,blue-collar,secondary,379,cellular,-1,0,0,1,0
+55,management,tertiary,0,unknown,-1,0,0,0,0
+29,blue-collar,primary,25,unknown,-1,0,0,0,0
+39,self-employed,tertiary,1047,unknown,-1,0,1,0,0
+52,blue-collar,secondary,1039,telephone,-1,0,0,0,0
